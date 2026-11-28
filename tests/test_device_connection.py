@@ -19,3 +19,6 @@ def test_android_device_is_connected():
 
 
     assert connected_devices, "Nenhum dispositivo Android conectado ao ADB."
+
+def test_app_abre(app):
+    assert app(resourceId="com.caniwebview.android:id/nav_view").wait(timeout=10)
